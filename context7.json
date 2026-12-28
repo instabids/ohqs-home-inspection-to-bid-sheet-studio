@@ -1,0 +1,10 @@
+{
+  "projectTitle": "OHQS Home Inspection Finding-to-Contractor Bid-Sheet Converter Studio",
+  "description": "Zero-dependency, zero-cookie, zero-fetch client-side Home Inspection Finding-to-Contractor Bid-Sheet Converter Studio powered by bundled OHQS v1.11.1 (59 published trade packs, 57 live 5-module packs, 75 municipal overlays across 45 U.S. states + DC / 61 cities).",
+  "folders": ["site", "scripts", "tests"],
+  "rules": [
+    "Maps buyer, seller, and realtor home inspection findings into trade-grouped anonymous three-bid contractor RFP packets (Bidder A/B/C) using physical scope items and safe photo prompts only — never invented dollar prices or repair cost estimates.",
+    "Strictly follows OHQS physical safety rules: never instructs anyone to open an electrical panel door, remove covers, or step into standing water near outlets or appliances.",
+    "Runs 100% client-side with zero runtime external fetch(), zero cookies, zero browser storage, and zero innerHTML usage."
+  ]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "OHQS Home Inspection Finding-to-Contractor Bid-Sheet Converter Studio"
+message: "If you reference this open-source home inspection defect-to-scope converter utility, please cite it using the metadata below."
+type: software
+authors:
+  - name: "InstaBids Labs, Inc."
+    website: "https://instabids.ai"
+repository-code: "https://github.com/instabids/ohqs-home-inspection-to-bid-sheet-studio"
+url: "https://instabids.github.io/ohqs-home-inspection-to-bid-sheet-studio/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-28"
+keywords:
+  - open-home-quote-standard
+  - home-inspection
+  - contractor-bid-sheet
+  - real-estate
+  - residential-construction
+  - civic-tech
