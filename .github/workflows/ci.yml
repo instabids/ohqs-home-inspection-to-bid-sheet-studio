@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Validate bundled OHQS v1.14.0 data, physical safety, DOM safety, and link hygiene
+      - name: Validate bundled OHQS v1.15.0 data, physical safety, DOM safety, and link hygiene
         run: python3 tests/validate_inspection_studio.py
       - name: Parse inspection-data.js and site/index.html with Node 22 vm.Script
         run: |
